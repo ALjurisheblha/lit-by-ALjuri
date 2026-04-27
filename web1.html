@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lit</title>
+<style>
+
+/*css*/ 
+
+body{
+    
+color:#1a0b68;
+
+background-color:#f5f5f5;
+/*efefef this colour is cool*/ 
+
+font-family:Garamond,serif;
+
+font-size: 120%;
+/*
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+*/
+
+
+
+h1{
+
+text-align:center;
+
+font-family: serif;
+color:#c32c31;
+
+}
+
+a{
+
+color:#D3968C;
+
+text-decoration: none;
+
+font-weight: bold;
+}
+
+a:hover{
+
+color:#f7193e;
+}
+
+
+
+/*
+.images {
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap: 10px;
+text-align:center;
+}
+هذا يخليها مرصوصة جنب بعض
+*/
+
+.images-row {
+/*column-count: 4;*/
+column-gap: 15px;
+/*max-width: 650px;*/
+margin: auto;
+display: flex;
+gap: 15px;
+padding: 10px;
+overflow-x: auto;
+}
+/* على اساس يبعد الشريط الي تحت الصور*/
+.images-row:-webkit-scrollbar{ display: none;}
+
+.images-row img{
+width: 100%;
+/*max-width: 300px;*/
+height: 300px;
+/*margin-bottom: 10px;*/
+border-radius: 10px;
+/*display: block;*/
+object-fit: cover;
+border-radius: 15px;
+flex-shrink: 0;
+transition: 0.3 ease;
+opacity: 0.9;
+aspect-ratio: 1/1;
+}
+
+.images-row img:hover{
+    transform: scale(1.03);
+    box-shadow: 0 15px 30px rgba(247, 170, 170, 0.723);
+opacity: 1;
+}
+/* CHAT GPT*/
+.hero {
+  height: 100vh;
+  /*background-image: url(love.jpeg);*/
+
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+
+}
+
+.hero-text {
+  color: white;
+  text-align: center;
+  background: rgba(0, 0, 0, 0); /* soft overlay */
+  padding: 20px;
+  border-radius: 10px;
+}
+ 
+
+.hero {
+  height: 99vh;
+  background-image: 
+    linear-gradient(rgba(0,0,0,0.3), rgba(0, 0, 0, 0)), 
+    url(skaite.jpeg);
+  background-size: cover;
+  background-position: center;
+  border-radius: 20px;
+  margin: 20px;
+  overflow: hidden;
+} }
+
+</style>
+</head>
+
+<body>
+
+    
+  <!-- حطي مربع يحطون فيه اسمهم اول مايدخلون و بعدها ترحيب فيهم باسمهم -->
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>ALJURI</h1>
+    <p style="text-shadow: 4px 4px 8px red;">Welcome to LIT</p>
+  </div>
+</section>
+
+<div class="cursor"></div>
+
+<!--    <p style="text-align:center;">
+
+ <b>HI there it's me ALjuri! <br>
+ This website is mywebsite!
+   i try to romanticize my life 
+not because my life is boring -which is wink wink-... 
+actually because i like programming since i had my first class at college, so here i am .
+<br><br>
+so WELCOME TO MY ONE SHOW WHERE YOU WATCH ME DO WHATEVER I WANT.<br><br>
+
+I had the idea from a girl 
+who did a website that had the thing she love and care about! 
+
+.so i told myself... why can't i do the same <br> 
+
+ and here i am creating my own
+ with my own style also with my own thing that i love
+<br><br>
+as you know guys this web is about the thing that i love . so here as you can see these pic that will take you'll to specific pages ... <br> 
+the firt page is about my intrest area, hope you like it!!.</b>
+ </p>
+-->
+
+
+<!-- put each pic in deffrient page-->
+<div class="images-row">
+
+    <a href="web2.html">
+            <!--  <img src="A.jpeg"> --> 
+    </a>
+
+    <a href="web3.html">
+        <img src="coffee.jpeg">
+    </a>
+
+    <a href="web2.html">
+        <img src="cote.jpeg">
+    </a>
+
+    <a href="web2.html">
+            <!--<img src="girl.jpeg">-->
+    </a>
+    
+
+    <a href="web2.html">
+              <!--<img src="tiger.jpeg">-->
+    </a>
+<a>
+  <img src="girlgraduate.jpeg">
+</a>
+<a>
+  <img src="saudimandancing.jpeg">
+</a>
+<a>
+  <img src="saudiwomen.jpeg">
+</a>
+</div>
+
+
+
+    <a href="web2.html">lets goo!</a>
+
+
+    
+
+    <form>
+<fieldset>
+<legend>Contact Details</legend> <label>Email Address: <input type="email" name="email"></label>
+<label>Phone Number: <input type="text" name="phone"></label>
+</fieldset> </form>
+
+</body>
+</html>
+
